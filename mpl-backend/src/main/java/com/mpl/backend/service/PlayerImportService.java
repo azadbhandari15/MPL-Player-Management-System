@@ -64,9 +64,9 @@ public class PlayerImportService {
         int total = 0;
 
         try (Workbook wb = WorkbookFactory.create(file.getInputStream())) {
-            Sheet sheet = wb.getSheet("Auction Sheet");                       // "Form responses 1"
+            Sheet sheet = wb.getSheetAt(0);                       // "Form responses 1"
             Row header = sheet.getRow(0);
-            int nameCol  = findCol(header, "player name");
+            int nameCol  = findCol(header, "name");
             int phoneCol = findCol(header, "phone");
             int imgCol   = findCol(header, "player image");
             int roleCol  = findCol(header, "player role");
