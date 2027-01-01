@@ -1,5 +1,7 @@
 # MPL v2: Architecture and Tech Stack
 
+
+### Artifact Link: https://claude.ai/artifact/GfYWHS4xsRKAxWZ2sN8J8U
 ## Architecture
 
 Keep one Spring Boot application, split into modules. Microservices would add cost with no benefit at this size.
